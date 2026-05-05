@@ -1,0 +1,48 @@
+# Problem: Largest Element in Array
+
+## 🏷️ Tags
+
+Array, Traversal
+
+## 🧩 Problem Statement
+
+Given an array of integers, find the largest element in the array.
+
+## 💡 Intuition
+
+* We need to find the maximum element
+* Brute force: sort the array → O(n log n)
+* Better: traverse once and keep track of max
+
+## ⚙️ Approach
+
+1. Initialize a variable `maxi` with first element
+2. Traverse the array
+3. Compare each element with `maxi`
+4. Update `maxi` if a larger value is found
+
+## 🧮 Complexity
+
+* Time Complexity: O(n)
+* Space Complexity: O(1)
+
+## 🧑‍💻 Code (Python)
+
+```python
+def largest(arr):
+    maxi = arr[0]
+    for num in arr:
+        if num > maxi:
+            maxi = num
+    return maxi
+```
+
+## 📌 Key Takeaways
+
+* Basic traversal problem
+* Foundation for many array problems
+
+## 🔁 Variations
+
+* Second largest element
+* Kth largest element
